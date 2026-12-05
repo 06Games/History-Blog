@@ -470,14 +470,12 @@ Au-delà de l'office religieux, la messe dominicale était l'occasion pour les h
     [Joachim],
     [],
 
-    [1784 #footnote(link("https://www.geneanet.org/registres/view/17414/259")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 269 recto : Joseph Antoine Maurin, le 29 mai 1784]) - 1793 #footnote(link("https://www.geneanet.org/registres/view/17414/272")[Registre des Baptêmes de Lantosque (1792 - 1796), folio 2 recto : Marie Thérèse Gaglio, le 3 février 1793])],
+    [~1784 #footnote(link("https://www.geneanet.org/registres/view/17414/259")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 269 recto : Joseph Antoine Maurin, le 29 mai 1784]) - >1793 #footnote(link("https://www.geneanet.org/registres/view/17414/272")[Registre des Baptêmes de Lantosque (1792 - 1796), folio 2 recto : Marie Thérèse Gaglio, le 3 février 1793])],
     [Truchi],
     [Boniface],
     [Chapelain],
 
-    table.cell(colspan: 4)[...],
-
-    [1804 #footnote(link("https://www.geneanet.org/registres/view/17493/29")[Registre des Sépultures de Lantosque (1803 - 1809), folio 3 verso : Jean Maurin, le 8 février 1804]) - 1824 #footnote(link("https://www.geneanet.org/registres/view/17450/7")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 recto])<1824_Thaon_Bonav>],
+    [\<1804 #footnote(link("https://www.geneanet.org/registres/view/17493/29")[Registre des Sépultures de Lantosque (1803 - 1809), folio 3 verso : Jean Maurin, le 8 février 1804]) - 1824 #footnote(link("https://www.geneanet.org/registres/view/17450/7")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 recto])<1824_Thaon_Bonav>],
     [Thaon],
     [Joseph],
     [Recteur de Saint-Colomban, puis à partir de 1824 et jusqu'en 1838, curé de l'église parroissal Saint-Pons au village #footnote(link("https://www.geneanet.org/registres/view/17423/69")[Registre des Baptêmes de Lantosque (1809 - 1835), page 130])],
@@ -489,14 +487,45 @@ Au-delà de l'office religieux, la messe dominicale était l'occasion pour les h
     [François],
     [Recteur],
 
-    [1835 #footnote(link("https://www.geneanet.org/registres/view/17450/15")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folios 14 recto]) - 1880 #footnote(link("https://www.geneanet.org/registres/view/17502/6")[2 Miec 75/3, Registre des Décès de Lantosque, 1880, n°18 : Abbé Pierre Philippe Innocent Thaon, le 24 mars 1880])],
+    [1835 #footnote(link("https://www.geneanet.org/registres/view/17450/15")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folios 14 recto]) - 1880-03-24 (décès) #footnote(link("https://www.geneanet.org/registres/view/17502/6")[2 Miec 75/3, Registre des Décès de Lantosque, 1880, n°18 : Abbé Pierre Philippe Innocent Thaon, le 24 mars 1880])],
     [Thaon],
     [Philippe],
     [Recteur],
 
-    table.cell(colspan: 4)[...],
+    [1881 - 1887-12-19 (décès) #footnote[Archives nationales, F/19/6635, Fichier des ecclésiastiques catholiques (Troisième République)]<fichier_eccl>],
+    [Ciarletti],
+    [Antoine],
+    [Né le 1813-12-04],
 
-    [1900 - 1909 #footnote[@maitre-autel]], [Boutron], [Victor], [Curé],
+    [1887 @fichier_eccl],
+    [Franco],
+    [Antoine],
+    [Né le 1851-08-20 à Falicon],
+
+    [1888 @fichier_eccl],
+    [Fillon],
+    [Pierre],
+    [Né le 1847-11-13 à Saint-Didier (Loire)],
+
+    [1891 - 1892 @fichier_eccl],
+    [Ghio],
+    [Joseph],
+    [Né le 1852-02-23 à Saorge],
+
+    [1896 @fichier_eccl],
+    [Tabary],
+    [Stanislas François],
+    [Né le 1857-12-08],
+
+    [1898 @fichier_eccl],
+    [Borel],
+    [Jean Baptiste],
+    [Né le 1863-11-24. S#super[t]-Colomban est sa 1#super[ère] affectation],
+
+    [1900 ou 1901 @fichier_eccl - 1909 #footnote[@maitre-autel]],
+    [Boutron ou Bourtron],
+    [Victor ou Jean-Baptiste],
+    [Curé],
 
     table.cell(colspan: 4)[...],
   ),
