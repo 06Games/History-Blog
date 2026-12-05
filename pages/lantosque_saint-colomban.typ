@@ -478,7 +478,7 @@ Au-delà de l'office religieux, la messe dominicale était l'occasion pour les h
     [\<1804 #footnote(link("https://www.geneanet.org/registres/view/17493/29")[Registre des Sépultures de Lantosque (1803 - 1809), folio 3 verso : Jean Maurin, le 8 février 1804]) - 1824 #footnote(link("https://www.geneanet.org/registres/view/17450/7")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 recto])<1824_Thaon_Bonav>],
     [Thaon],
     [Joseph],
-    [Recteur de Saint-Colomban, puis à partir de 1824 et jusqu'en 1838, curé de l'église parroissal Saint-Pons au village #footnote(link("https://www.geneanet.org/registres/view/17423/69")[Registre des Baptêmes de Lantosque (1809 - 1835), page 130])],
+    [Recteur de Saint-Colomban, puis à partir de 1824 et jusqu'en 1838, curé de l'église parroissale Saint-Pons au village #footnote(link("https://www.geneanet.org/registres/view/17423/69")[Registre des Baptêmes de Lantosque (1809 - 1835), page 130])],
 
     [1824 @1824_Thaon_Bonav], [Bonaventura], [P. Fr.], [Vice-recteur],
 
@@ -492,10 +492,10 @@ Au-delà de l'office religieux, la messe dominicale était l'occasion pour les h
     [Philippe],
     [Recteur],
 
-    [1881 - 1887-12-19 (décès) #footnote[Archives nationales, F/19/6635, Fichier des ecclésiastiques catholiques (Troisième République)]<fichier_eccl>],
+    [1881 - 1887-12-17 (décès) #footnote[Archives nationales, F/19/6635, Fichier des ecclésiastiques catholiques (Troisième République)]<fichier_eccl> #footnote(link("https://www.geneanet.org/registres/view/17502/160")[2 Miec 75/5, Registre des Décès de Lantosque, 1887, n°64 : Abbé Antoine Ciarletti, le 18 décembre 1887])],
     [Ciarletti],
     [Antoine],
-    [Né le 1813-12-04],
+    [Né le 1813-12-04 à Lantosque],
 
     [1887 @fichier_eccl],
     [Franco],
