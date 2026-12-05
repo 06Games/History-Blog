@@ -348,7 +348,7 @@ Le clocher, ajouté ultérieurement, fut achevé en 1888 #footnote[Solenne Szys,
 #figure(caption: [Le maître-autel de l'église avant l'incendie de 1915 (col. Emma ROBINI)], side-by-side(
   fit-image("/assets/lantosque-saint-colomban/st_col/eglise/eglise_maitre_autel_bef-1915.png", width: 100%),
   fit-image("/assets/lantosque-saint-colomban/st_col/eglise/eglise_maitre_autel_bef-1915_verso.png", width: 100%),
-))
+))<maitre-autel>
 
 #figure(
   caption: [Les anciennes tuiles écailles émaillées du clocher (col. Emma ROBINI)],
@@ -453,6 +453,53 @@ Au-delà de l'office religieux, la messe dominicale était l'occasion pour les h
 #figure(
   caption: [Le cimetière actuel (2020-08-03)],
   fit-image("/assets/lantosque-saint-colomban/st_col/eglise/cimetiere_2020-08-03.jpg"),
+)
+
+#figure(
+  caption: [Liste non exhaustive des prêtres et curés de Saint-Colomban],
+  table(
+    columns: (3cm, 1fr, 1fr, 2.5fr),
+    table.header([*Dates*], [*Nom*], [*Prénom*], [*Notes*]),
+    [1777 #footnote(link("https://www.geneanet.org/registres/view/17492/197")[Registre des Sépultures de Lantosque (1679 - 1781), page 411 : Note sur le retard d'écriture des sépultures de deux Ciais])],
+    [Ramin],
+    [Louis],
+    [Puis vicaire à partir de 1779 jusqu'en 1781 en remplacement de Thomas Passeron, et ne semble plus avoir de rattachement particulier],
+
+    [1783 #footnote(link("https://www.geneanet.org/registres/view/17414/257")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 267 recto : Louis Gaglio, le 16 octobre 1783])],
+    [Graglia],
+    [Joachim],
+    [],
+
+    [1784 #footnote(link("https://www.geneanet.org/registres/view/17414/259")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 269 recto : Joseph Antoine Maurin, le 29 mai 1784]) - 1793 #footnote(link("https://www.geneanet.org/registres/view/17414/272")[Registre des Baptêmes de Lantosque (1792 - 1796), folio 2 recto : Marie Thérèse Gaglio, le 3 février 1793])],
+    [Truchi],
+    [Boniface],
+    [Chapelain],
+
+    table.cell(colspan: 4)[...],
+
+    [1804 #footnote(link("https://www.geneanet.org/registres/view/17493/29")[Registre des Sépultures de Lantosque (1803 - 1809), folio 3 verso : Jean Maurin, le 8 février 1804]) - 1824 #footnote(link("https://www.geneanet.org/registres/view/17450/7")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 recto])<1824_Thaon_Bonav>],
+    [Thaon],
+    [Joseph],
+    [Recteur de Saint-Colomban, puis à partir de 1824 et jusqu'en 1838, curé de l'église parroissal Saint-Pons au village #footnote(link("https://www.geneanet.org/registres/view/17423/69")[Registre des Baptêmes de Lantosque (1809 - 1835), page 130])],
+
+    [1824 @1824_Thaon_Bonav], [Bonaventura], [P. Fr.], [Vice-recteur],
+
+    [1824 #footnote(link("https://www.geneanet.org/registres/view/17450/8")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 verso]) - 1834 #footnote(link("https://www.geneanet.org/registres/view/17450/15")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folios 13 verso])],
+    [Rougier ou Roggier],
+    [François],
+    [Recteur],
+
+    [1835 #footnote(link("https://www.geneanet.org/registres/view/17450/15")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folios 14 recto]) - 1880 #footnote(link("https://www.geneanet.org/registres/view/17502/6")[2 Miec 75/3, Registre des Décès de Lantosque, 1880, n°18 : Abbé Pierre Philippe Innocent Thaon, le 24 mars 1880])],
+    [Thaon],
+    [Philippe],
+    [Recteur],
+
+    table.cell(colspan: 4)[...],
+
+    [1900 - 1909 #footnote[@maitre-autel]], [Boutron], [Victor], [Curé],
+
+    table.cell(colspan: 4)[...],
+  ),
 )
 
 #pagebreak()
