@@ -450,6 +450,19 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
 
 == Les curés
 
+#let people(name, firstname, filiation: none, notes: none, birth: none, death: none) = align(left)[
+  *#name* #firstname #if filiation != none { text(size: 0.8em, style: "italic", filiation) }\
+  #if (birth != none or death != none) {
+    text(size: 0.9em)[
+      #if (birth != none) [ \* #birth ]
+      #if (birth != none and death != none) [ #h(0.25cm) ]
+      #if (death != none) [ † #death ]
+    ]
+    linebreak()
+  }
+  #text(size: 0.9em, fill: gray.darken(50%), notes)
+]
+
 #table(
   columns: (auto, auto, 1fr, 1fr, 1fr),
   inset: (
@@ -527,70 +540,65 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
 == Les notaires
 
 #table(
-  columns: (1fr, 1fr, 1.5fr, 2fr, 2fr, 3fr),
-  inset: (
-    x: 5pt,
-    y: 10pt,
-  ),
+  columns: (2cm, 2cm, 1fr),
   align: horizon,
-  table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Prénom*], [*Nom*], [*Filiation*], [*Notes*]),
+  table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
   [1579],
   [1588],
-  [Jean \ Antoine],
-  [Auda],
-  [],
-  [Un chiffre "2" est écrit sur la couverture, cela signifie t-il qu'il s'agit du 2#super[nd] protocole ?],
+  people(
+    [Auda],
+    [Jean Antoine],
+    notes: [Un chiffre "2" est écrit sur la couverture, cela signifie t-il qu'il s'agit du 2#super[nd] protocole ?],
+  ),
 
   [1582 #footnote(link("https://archives06.fr/ark:/79346/765900.2436491/dao/0/75")[3E 113/1 f.74])],
   [1619],
-  [Philippe],
-  [Thaon],
-  [fils de Paul],
-  [],
+  people([Thaon], [Philippe], filiation: [fils de Paul]),
 
   [1583 #footnote(link("https://archives06.fr/ark:/79346/765900.2436491/dao/0/141")[3E 113/1 f.139])],
   [],
-  [Honoré],
-  [Thaon],
-  [],
-  [],
+  people([Thaon], [Honoré]),
 
   [1584 #footnote(link("https://archives06.fr/ark:/79346/765900.2436491/dao/0/159")[3E 113/1 f.158])],
   [],
-  [Pierre],
-  [Martel],
-  [],
-  [],
+  people([Martel], [Pierre]),
 
   [],
   [1586 #footnote([Dans son testament #link("https://archives06.fr/ark:/79346/765900.2436491/dao/0/249")[3E 113/1 f.280]])],
-  [Antoine],
-  [Lanti],
-  [],
-  [],
+  people([Lanti], [Antoine]),
 
   [1610],
   [1626],
-  [Jean],
-  [Auda],
-  [fils du \ susnommé \ Jean-Antoine],
-  [Le protocole de 1610 est présenté comme étant le 3#super[ème]],
+  people(
+    [Auda],
+    [Jean],
+    filiation: [fils du susnommé Jean-Antoine],
+    notes: [Le protocole de 1610 est présenté comme étant le 3#super[ème]],
+  ),
 
-  [1626], [], [André], [Thaon], [], [],
-  [1673], [1703], [Pierre], [Malaussena], [], [],
-  [1680], [1697], [André], [Fighiera], [], [],
-  [], [\<1712 (décès de l'épouse)], [Jean Baptiste], [Doya], [], [],
-  [], [1711 (décès à 60 ans)], [Jules César], [Daloni], [], [],
-  [], [1715 (décès à 65 ans)], [Claude Philippe], [Doya], [], [],
-  [1713], [1758 (décès à 66 ans)], [Charles \ Antoine], [Daloni], [fils du \ susnommé \ Jules César], [],
-  [1723], [1732 (décès à 68 ans)], [Jean Baptiste], [Oddo], [fils de Jean François], [],
-  [], [1757 (décès à 70 ans)], [Antoine \ François], [Oddo], [fils du \ susnommé \ Jean Baptiste], [],
-  [1738], [1783], [Joseph], [Buffonio], [], [],
-  [1756], [1758 (décès à 38 ans)], [Pierre Antoine], [Galli], [fils de Barthélémy], [],
-  [1760], [1772], [Pierre \ Thomas], [Daloni], [], [],
-  [1767], [1776], [Pierre \ Philippe], [Fighiera], [], [],
-  [1777], [1800], [Barthélémy], [Passeroni], [], [],
-  [1785], [1794], [Alexandre], [Boetto], [], [],
+  [1626], [], people([Thaon], [André]),
+  [1673], [1703], people([Malaussena], [Pierre]),
+  [1680], [1697], people([Fighiera], [André]),
+  [], [\<1712], people([Doya], [Jean Baptiste], notes: [Mentionné au décès de sa veuve le 1712-10-25]),
+  [], [1711], people([Daloni], [Jules César], death: [1711-12-18 à 60 ans]),
+  [], [1715], people([Doya], [Claude Philippe], death: [1715-08-09 à 65 ans]),
+
+  [1713],
+  [1757],
+  people([Daloni], [Charles Antoine], filiation: [fils du susnommé Jules César], death: [1758-01-18 à 66 ans]),
+
+  [1723], [1732], people([Oddo], [Jean Baptiste], filiation: [fils de Jean François], death: [1732-01-07 à 68 ans]),
+
+  [],
+  [1757],
+  people([Oddo], [Antoine François], filiation: [fils du susnommé Jean Baptiste], death: [1757-06-29 à 70 ans]),
+
+  [1738], [1783], people([Buffonio], [Joseph]),
+  [1756], [1758], people([Galli], [Pierre Antoine], filiation: [fils de Barthélémy], death: [1758-06-04 à 38 ans]),
+  [1760], [1772], people([Daloni], [Pierre Thomas]),
+  [1767], [1776], people([Fighiera], [Pierre Philippe]),
+  [1777], [1800], people([Passeroni], [Barthélémy]),
+  [1785], [1794], people([Boetto], [Alexandre]),
 )
 
 #pagebreak()
