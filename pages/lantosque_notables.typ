@@ -565,7 +565,7 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
 
   [],
   [1586 #footnote([Dans son testament #link("https://archives06.fr/ark:/79346/765900.2436491/dao/0/249")[3E 113/1 f.280]])],
-  people([Lanti], [Antoine]),
+  people([Lanti], [Antoine], death: [\~1586-06-27 (testament)]),
 
   [1610],
   [1626],
@@ -603,37 +603,97 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
 
 #pagebreak()
 
-== Les médecins et chirurgiens
+== Les insinuateurs
 
 #table(
-  columns: (1fr, 1fr, 1fr, 1fr, 1fr),
-  inset: (
-    x: 5pt,
-    y: 10pt,
-  ),
+  columns: (2cm, 2cm, 1fr),
   align: horizon,
-  table.header([*1#super[ère] Mention*], [*D#super[ère] Mention*], [*Prénom*], [*Nom*], [*Notes*]),
-  [], [], [], [], [],
+  table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
+
+  [],
+  [],
+  people(
+    [Torrini],
+    [Barthélémy],
+    notes: [Archiviste #footnote(link("https://www.treccani.it/enciclopedia/giulio-torrini_%28Dizionario-Biografico%29/")[Dizionario Biografico degli Italiani - Volume 96, 2019, MERLOTTI Andrea : _TORRINI Giulio_])\
+      Époux de Françoise Thaon, fille du capitaine Philippe Thaon\
+      Père du C#super[te] Jules Torrini de Monastero surnommé "Le Grand Torrini", médecin personnel de la duchesse Christine de France],
+    death: [\~1649-09-22 (testament)],
+  ),
+
+  [1617], [1628], people([Torrini], [Louis], filiation: [fils de Jacques]),
+
+  [],
+  [1718],
+  people([Figheria], [Charles Antoine], filiation: [fils de Philippe], birth: [1663-06-13], death: [1718-02-27]),
+
+  [1720], [1730], people([Figheria], [Joseph]),
+)
+
+== Les chirurgiens
+
+#table(
+  columns: (2cm, 2cm, 1fr),
+  align: horizon,
+  table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
+  [1699], [], people([Steve], [Joseph]),
+  [], [1748], people([Passeron], [Jean Baptiste], death: [1748-02-25 à 80 ans]),
+  [1756], [], people([Passeron], [Alexandre]),
+  [1763], [], people([Galli], [Baptiste]),
 )
 
 #pagebreak()
 
+== Les avocats
+
+#table(
+  columns: (2cm, 2cm, 1fr),
+  align: horizon,
+  table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
+  [1712], [1726], people([Auda], [Jean Thomas]),
+  [], [1730], people([Figheria], [Honoré], filiation: [fils de Jean], death: [1730-10-07 à 80 ans]),
+
+  [],
+  [1752],
+  people(
+    [Figheria],
+    [Jean Baptiste],
+    filiation: [fils de Charles André],
+    death: [1752-01-25 à 65 ans],
+    notes: [Révérend],
+  ),
+)
+
 == Les capitaines
 
 #table(
-  columns: (1fr, 1fr, 1.5fr, 2fr, 5fr),
-  inset: (
-    x: 5pt,
-    y: 10pt,
-  ),
+  columns: (2cm, 2cm, 1fr),
   align: horizon,
-  table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Prénom*], [*Nom*], [*Notes*]),
-  [° #sym.tilde.basic 1530],
-  [† 1623],
-  [Philippe],
-  [Thaon],
-  [Capitaine des milices de Lantosque et Belvédère \ Anobli par lettres patentes du duc Charles Emmanuel I#super[er] de Savoie le 16 janvier 1617 \ Père du S#super[gr] Pierre Thaon de Saint-André, dont descend la lignée des Thaon de Revel],
+  table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
+  [],
+  [1623],
+  people(
+    [Thaon],
+    [Philippe],
+    notes: [
+      Capitaine des milices de Lantosque et Belvédère \
+      Anobli par lettres patentes du duc Charles Emmanuel I#super[er] de Savoie le 16 janvier 1617 \
+      Père du S#super[gr] Pierre Thaon de Saint-André, dont descend la lignée des Thaon de Revel
+    ],
+    birth: [\~1530],
+    death: [1623],
+  ),
 
-  [1665], [], [Jules César], [Auda], [Fils du notaire Jean Auda ?],
-  [1668], [1675], [Joseph \ François], [Buffonio], [],
+  [1665], [], people([Auda], [Jules César], filiation: [fils du notaire Jean Auda ?]),
+  [1668], [1675], people([Buffonio], [Joseph François]),
+
+  [], [1718], people([Buffon], [Jean Dominique], death: [1718-05-25 à 45 ans]),
+
+  [],
+  [],
+  people(
+    [Thaon],
+    [Joseph],
+    notes: [Capitaine du régiment national de Nice\ Mentionné au décès de son fils le 1754-11-06],
+  ),
 )
