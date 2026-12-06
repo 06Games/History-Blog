@@ -808,6 +808,11 @@ Une buvette était présente au quartier du Coulet dans la maison à droite de l
 
 Tous les étés, un festin est réalisé sur la place devant l'église.
 
+#figure(fit-image("/assets/lantosque-saint-colomban/st_col/eglise/festin_1923-1924.jpg", width: 75%), caption: [
+  Procession du festin de Saint-Colomban en 1923 ou 1924
+])
+
+
 #figure(
   caption: [Bons d'entrée pour le bal de septembre 1936],
   side-by-side(
