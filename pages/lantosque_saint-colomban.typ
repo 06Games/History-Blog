@@ -456,94 +456,101 @@ Au-delà de l'office religieux, la messe dominicale était l'occasion pour les h
 )
 
 #figure(
-  caption: [Liste non exhaustive des prêtres et curés de Saint-Colomban],
-  table(
-    columns: (3cm, 1fr, 1fr, 2.5fr),
-    table.header([*Dates*], [*Nom*], [*Prénom*], [*Notes*]),
-    [1777 #footnote(link("https://www.geneanet.org/registres/view/17492/197")[Registre des Sépultures de Lantosque (1679 - 1781), page 411 : Note sur le retard d'écriture des sépultures de deux Ciais])],
-    [Ramin],
-    [Louis],
-    [Puis vicaire à partir de 1779 jusqu'en 1781 en remplacement de Thomas Passeron, et ne semble plus avoir de rattachement particulier],
+  caption: [Liste non exhaustive des chapelains et curés de Saint-Colomban],
+  {
+    let pretre(nom, prenom, notes: none, birth: none, death: none) = align(left)[
+      *#nom* #prenom\
+      #if (birth != none or death != none) {
+        text(size: 0.9em)[
+          #if (birth != none) [ \* #birth ]
+          #if (birth != none and death != none) [ #h(0.25cm) ]
+          #if (death != none) [ † #death ]
+        ]
+        linebreak()
+      }
+      #text(size: 0.9em, fill: gray.darken(50%), notes)
+    ]
 
-    [1783 #footnote(link("https://www.geneanet.org/registres/view/17414/257")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 267 recto : Louis Gaglio, le 16 octobre 1783])],
-    [Graglia],
-    [Joachim],
-    [],
+    table(
+      columns: (4cm, 1fr),
+      table.header([*Dates d'affectation*], [*Renseignements*]),
+      [1777 #footnote(link("https://www.geneanet.org/registres/view/17492/197")[Registre des Sépultures de Lantosque (1679 - 1781), page 411 : Note sur le retard d'écriture des sépultures de deux Ciais])],
+      pretre(
+        [Ramin],
+        [Louis],
+        notes: [Puis vicaire à partir de 1779 jusqu'en 1781 en remplacement de Thomas Passeron, et ne semble plus avoir de rattachement particulier],
+      ),
 
-    [\~1784 #footnote(link("https://www.geneanet.org/registres/view/17414/259")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 269 recto : Joseph Antoine Maurin, le 29 mai 1784]) - \~1793 #footnote(link("https://www.geneanet.org/registres/view/17414/272")[Registre des Baptêmes de Lantosque (1792 - 1796), folio 2 recto : Marie Thérèse Gaglio, le 3 février 1793])],
-    [Truchi],
-    [Boniface],
-    [Chapelain\ Ne semble plus desservir Saint-Colomban à partir de la fin 1793 puisque les morts avaient été enterré sans sacrements durant la guerre],
+      [1783 #footnote(link("https://www.geneanet.org/registres/view/17414/257")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 267 recto : Louis Gaglio, le 16 octobre 1783])],
+      pretre([Graglia], [Joachim]),
 
-    [\<An IX (1801) #footnote(link("https://www.geneanet.org/registres/view/17533/22")[Recensement de Lantosque (An IX), n°937]) - 1824 #footnote(link("https://www.geneanet.org/registres/view/17450/7")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 recto])<1824_Thaon_Bonav>],
-    [Thaon],
-    [Joseph],
-    [Recteur de Saint-Colomban, puis à partir de 1824 et jusqu'en 1838, curé de l'église parroissale Saint-Pons au village #footnote(link("https://www.geneanet.org/registres/view/17423/69")[Registre des Baptêmes de Lantosque (1809 - 1835), page 130])],
+      [1784 #footnote(link("https://www.geneanet.org/registres/view/17414/259")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 269 recto : Joseph Antoine Maurin, le 29 mai 1784]) - 1793 #footnote(link("https://www.geneanet.org/registres/view/17414/272")[Registre des Baptêmes de Lantosque (1792 - 1796), folio 2 recto : Marie Thérèse Gaglio, le 3 février 1793])],
+      pretre(
+        [Truchi],
+        [Boniface],
+        notes: [Chapelain\ Ne semble plus desservir Saint-Colomban à partir de la fin 1793 puisque les morts avaient été enterrés sans sacrements durant la guerre],
+      ),
 
-    [1824 @1824_Thaon_Bonav], [Bonaventura], [P. Fr.], [Vice-recteur],
+      [An IX (1801) #footnote(link("https://www.geneanet.org/registres/view/17533/22")[Recensement de Lantosque (An IX), n°937]) - 1824 #footnote(link("https://www.geneanet.org/registres/view/17450/7")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 recto])<1824_Thaon_Bonav>],
+      pretre(
+        [Thaon],
+        [Joseph Honoré],
+        notes: [Recteur de Saint-Colomban, puis à partir de 1824 et jusqu'en 1838, curé de l'église parroissiale Saint-Pons au village #footnote(link("https://www.geneanet.org/registres/view/17423/69")[Registre des Baptêmes de Lantosque (1809 - 1835), page 130])],
+        birth: [1764-12-19 à Lantosque],
+      ),
 
-    [1824 #footnote(link("https://www.geneanet.org/registres/view/17450/8")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 verso]) - 1834 #footnote(link("https://www.geneanet.org/registres/view/17450/15")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folios 13 verso])],
-    [Rougier ou Roggier],
-    [François],
-    [Recteur],
+      [1824 @1824_Thaon_Bonav], pretre([Bonaventura], [P. Fr.], notes: [Vice-recteur]),
 
-    [1835 #footnote(link("https://www.geneanet.org/registres/view/17450/15")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folios 14 recto]) - 1880-03-24 (décès) #footnote(link("https://www.geneanet.org/registres/view/17502/6")[2 Miec 75/3, Registre des Décès de Lantosque, 1880, n°18 : Abbé Pierre Philippe Innocent Thaon, le 24 mars 1880])],
-    [Thaon],
-    [Philippe],
-    [Sacerdote en 1829 puis recteur à partir de 1835],
+      [1824 #footnote(link("https://www.geneanet.org/registres/view/17450/8")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folio 6 verso]) - 1834 #footnote(link("https://www.geneanet.org/registres/view/17450/15")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folios 13 verso])],
+      pretre([Rougier / Roggier], [François], notes: [Recteur]),
 
-    [1881 #footnote(link("https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_061794/diocese_134")[Archives nationales, F/19/6635, Fichier des ecclésiastiques catholiques (Troisième République)])<fichier_eccl> - 1887-12-17 (décès) #footnote(link("https://www.geneanet.org/registres/view/17502/160")[2 Miec 75/5, Registre des Décès de Lantosque, 1887, n°64 : Abbé Antoine Ciarletti, le 18 décembre 1887])],
-    [Ciarletti],
-    [Antoine],
-    [Né le 1813-12-04 à Lantosque],
+      [1835 #footnote(link("https://www.geneanet.org/registres/view/17450/15")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820 - 1837), folios 14 recto])\- 1880 #footnote(link("https://www.geneanet.org/registres/view/17502/6")[2 Miec 75/3, Registre des Décès de Lantosque, 1880, n°18 : Abbé Pierre Philippe Innocent Thaon, le 24 mars 1880])<1880_thaon>],
+      pretre(
+        [Thaon],
+        [Philippe],
+        notes: [Sacerdote en 1829 puis recteur à partir de 1835],
+        birth: [7 nivôse an XI (1802-12-28) à Lantosque],
+        death: [1880-03-24 à Lantosque @1880_thaon],
+      ),
 
-    [1887 @fichier_eccl],
-    [Franco],
-    [Antoine],
-    [Né le 1851-08-20 à Falicon],
+      [1881 #footnote(link("https://www.siv.archives-nationales.culture.gouv.fr/siv/UD/FRAN_IR_061794/diocese_134")[Archives nationales, F/19/6635, Fichier des ecclésiastiques catholiques (Troisième République)])<fichier_eccl> - 1887 #footnote(link("https://www.geneanet.org/registres/view/17502/160")[2 Miec 75/5, Registre des Décès de Lantosque, 1887, n°64 : Abbé Antoine Ciarletti, le 18 décembre 1887])<1887_ciarletti>],
+      pretre(
+        [Ciarletti],
+        [Antoine],
+        birth: [1813-12-04 à Lantosque @fichier_eccl],
+        death: [1887-12-17 à Lantosque @1887_ciarletti @fichier_eccl],
+      ),
 
-    [1888 @fichier_eccl],
-    [Fillon],
-    [Pierre],
-    [Né le 1847-11-13 à Saint-Didier (Loire)],
+      [1888 @fichier_eccl], pretre([Fillon], [Pierre], birth: [1847-11-13 à S#super[t]-Didier, Loire @fichier_eccl]),
 
-    [1891 - 1892 @fichier_eccl],
-    [Ghio],
-    [Joseph],
-    [Né le 1852-02-23 à Saorge],
+      [1887 @fichier_eccl - 1891 #footnote(link("https://archives06.fr/ark:/79346/9b56a6d2e75f3d28e97044e9f373f5bb/img:06M_0112_0410")[A.D.A.M., 6 M 112, Recensement de Lantosque (1891), folio 30])],
+      pretre([Franco], [Antoine], birth: [1851-08-20 à Falicon @fichier_eccl]),
 
-    [1896 @fichier_eccl],
-    [Tabary],
-    [Stanislas François],
-    [Né le 1857-12-08],
+      [1891 - 1892 @fichier_eccl], pretre([Ghio], [Joseph], birth: [1852-02-23 à Saorge @fichier_eccl]),
 
-    [1898 @fichier_eccl],
-    [Borel],
-    [Jean Baptiste],
-    [Né le 1863-11-24.\ S#super[t]-Colomban est sa 1#super[ère] affectation],
+      [1896 @fichier_eccl], pretre([Tabary], [Stanislas François], birth: [1857-12-08 @fichier_eccl]),
 
-    [1900 ou 1901 @fichier_eccl - 1909 #footnote[Voir @maitre-autel]],
-    [Boutron ou\ Bourtron],
-    [Victor ou\ Jean-Baptiste],
-    [Curé],
+      [1898 @fichier_eccl - 1901],
+      pretre(
+        [Borel],
+        [Jean Baptiste],
+        notes: [S#super[t]-Colomban est sa 1#super[ère] affectation],
+        birth: [1863-11-24 @fichier_eccl],
+      ),
 
-    [1911 #footnote(link("https://archives06.fr/ark:/79346/30020bd7f62eeeace91cf99d70db73ca/img:06M_0112_0037")[A.D.A.M., 6 M 112, Recensement de Lantosque (1911), page 58])],
-    [Menu],
-    [Jean-Baptiste],
-    [Né en 1881 à Lantosque],
+      [1901 @fichier_eccl - 1909 #footnote[Voir @maitre-autel]],
+      pretre([Boutron], [Victor], birth: [1871-12-27 à Cannes @fichier_eccl]),
 
-    [1921 #footnote(link("https://archives06.fr/ark:/79346/b6544f4260df65a73dff7c794eff21b4/img:06M_0112_0070")[A.D.A.M., 6 M 112, Recensement de Lantosque (1921), page 50])],
-    [Otto-Brondé],
-    [Eugène],
-    [Né en 1882 à Saint-Sauveur],
+      [1911 #footnote(link("https://archives06.fr/ark:/79346/30020bd7f62eeeace91cf99d70db73ca/img:06M_0112_0037")[A.D.A.M., 6 M 112, Recensement de Lantosque (1911), page 58])],
+      pretre([Menu], [Jean-Baptiste], birth: [1881 à Lantosque]),
 
-    [1931 #footnote(link("https://archives06.fr/ark:/79346/9f3154b92094bc96c41d76e7ea88b687/img:06M_0112_0133")[A.D.A.M., 6 M 112, Recensement de Lantosque (1931), page 51])],
-    [Fantino],
-    [Louis],
-    [Né en 1876 à Saint-Martin-Vésubie],
+      [1921 #footnote(link("https://archives06.fr/ark:/79346/b6544f4260df65a73dff7c794eff21b4/img:06M_0112_0070")[A.D.A.M., 6 M 112, Recensement de Lantosque (1921), page 50])],
+      pretre([Otto-Brondé], [Eugène], birth: [1882 à S#super[t]-Sauveur]),
 
-    table.cell(colspan: 4)[...],
-  ),
+      [1931 #footnote(link("https://archives06.fr/ark:/79346/9f3154b92094bc96c41d76e7ea88b687/img:06M_0112_0133")[A.D.A.M., 6 M 112, Recensement de Lantosque (1931), page 51])],
+      pretre([Fantino], [Louis], birth: [1876 à S#super[t]-Martin-Vésubie]),
+    )
+  },
 )
 
 #pagebreak()
