@@ -325,9 +325,16 @@ Les terrains de la Colle ont été rachetés, autour de 2020, par les Allari de 
 
 == La religion
 
-Une première chapelle, vraisemblablement dédiée à Saint-Colomban, se trouvait sans doute dans le quartier de la Gleya #footnote[Solenne Szys, "La vallée de St Colomban (Saint-Colomban, Gorblaou, Camari) - Territoire de Lantosque : Éléments d'histoire d'une communauté oubliée", _AMONT, Pays vésubien_, n° 1, 2000, p. 2.]. Une seconde chapelle a ensuite été bâtie à l'emplacement de l'église actuelle. Cette dernière devint église paroissiale à la Révolution.
+Une première chapelle, vraisemblablement dédiée à Saint-Colomban, se trouvait sans doute dans le quartier de la Gleya #footnote[Solenne Szys, "La vallée de St Colomban (Saint-Colomban, Gorblaou, Camari) - Territoire de Lantosque : Éléments d'histoire d'une communauté oubliée", _AMONT, Pays vésubien_, n° 1, 2000, p. 2.].
+Une seconde chapelle a ensuite été bâtie à l'emplacement de l'église actuelle.
 
-Le premier registre tenu à Saint-Colomban date de janvier 1797 et contenait de manière mélangée les actes de baptêmes (au nombre de 202), de confirmations, de mariages (au nombre de 51), et de sépultures survenus jusqu'en 1819. Ils furent à partir de 1820 rédigés dans des registres séparés. #footnote[Ce registre ne m'est pas parvenu, mais on connait son existance au travers des notes d'ouvertures des registres de baptêmes et de marriages de 1820 #link("https://www.geneanet.org/registres/view/17450/2")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820-1837)] et #link("https://www.geneanet.org/registres/view/17488")[Registre des Mariages de Saint-Colomban de Lantosque (1820-1837)] #sym.dash.em "Dichiaro io sott.o Rettore attuale di questa Soccorsale di S.o Colombano, che oltre il presente libro per li matrimoni vi è gia un altro libro tutto unito con li battezimi, confirmati, e deffonti, principiato nell'anno mille settecento novanta sette, il quale contiene cinquant'uno matrimonio registrati in d.o libro, in cui possono trovarsi in caso di bisogno. Li matrimoni antecedenti all'anno 1797 sono stati registrati nel libro della Parrochia di Lantosca. D. Giuseppe Thaon Rettore"] De la restauration sarde en 1814 jusqu'au rattachement du Comté de Nice à la France en 1860, les registres de la parroisse avaient valeur d'état civil.
+Un tombeau fut construit à l'interieur de cette dernière autour de la fin 1773, la première inhumation s'y tient le 16 janvier 1774 et fut dirigée par le prêtre usuel de Lantosque #footnote[#link("https://www.geneanet.org/registres/view/17492/190")[Registre des Sépultures de Lantosque (1679-1781): #text(lang: "la")["_Marie Thaon Besso vidua Petri Ciais ætate annorum circiter 60 sacramento pænitentiæ et Eucharistiæ, non extremæ unctionis munita obiit die 15 januarii 1774, et die sequenti sepulta fuit in tumulo recenter constructo in Saccello S. Colombani, huc tamen delatis parrocho presentaneo integre solitis funeralibus._"]]].
+
+Un chapelain permanent est attitré à partir de 1784 (voir @liste_pretres_st_col).
+
+La chapelle devint église paroissiale à la Révolution.
+
+Le premier registre tenu exclusivement à Saint-Colomban date de janvier 1797 et contenait de manière mélangée les actes de baptêmes (au nombre de 202), de confirmations, de mariages (au nombre de 51), et de sépultures survenus jusqu'en 1819. Ils furent à partir de 1820 rédigés dans des registres séparés. #footnote[Ce registre ne m'est pas parvenu, mais on connait son existance au travers des notes d'ouvertures des registres de baptêmes et de marriages de 1820 #link("https://www.geneanet.org/registres/view/17450/2")[Registre des Baptêmes de Saint-Colomban de Lantosque (1820-1837)] et #link("https://www.geneanet.org/registres/view/17488")[Registre des Mariages de Saint-Colomban de Lantosque (1820-1837)] #sym.dash.em "Dichiaro io sott.o Rettore attuale di questa Soccorsale di S.o Colombano, che oltre il presente libro per li matrimoni vi è gia un altro libro tutto unito con li battezimi, confirmati, e deffonti, principiato nell'anno mille settecento novanta sette, il quale contiene cinquant'uno matrimonio registrati in d.o libro, in cui possono trovarsi in caso di bisogno. Li matrimoni antecedenti all'anno 1797 sono stati registrati nel libro della Parrochia di Lantosca. D. Giuseppe Thaon Rettore"] De la restauration sarde en 1814 jusqu'au rattachement du Comté de Nice à la France en 1860, les registres de la parroisse avaient valeur d'état civil.
 
 Le saint patron faisait l'objet d'une dévotion particulière en raison de ses vertus thaumaturgiques #footnote["Saint Colomban de Lantosque - Mémoire ethnologie rurale", portail _Vesubian_ (vesubian.com).] : la tradition lui prêtait le don de rendre la parole aux muets grâce à l'eau d'une source jaillissant près d'une ferme. Des familles venaient à pied des vallées voisines avec leurs enfants dans l'espoir d'une guérison, ce qui avait inspiré une boutade locale : "Tiens, celui-là il vient de St Colomban !" pour désigner une personne très bavarde.
 
@@ -448,7 +455,7 @@ On prêtait aux cloches de Saint-Colomban le don d'éloigner les orages #footnot
 
 Au-delà de l'office religieux, la messe dominicale était l'occasion pour les habitants de se retrouver, d'échanger les nouvelles et de s'organiser pour les travaux et coups de main de la semaine #footnote["Saint Colomban de Lantosque - Mémoire ethnologie rurale", op. cit.].
 
-À droite de l'édifice, une petite pièce servait à l'origine de cimetière _ad sanctos_ #footnote[Solenne Szys, op. cit., p. 3.]. La terre et le sable nécessaires aux inhumations y auraient été montés à dos d'homme dans des récipients confectionnés à partir de fonds d'épicéa #footnote[Solenne Szys, op. cit., p. 3.]. Le cimetière communal actuel, situé plus haut et dominant le hameau, semble quant à lui avoir été aménagé entre 1808 et 1874.
+À droite de l'édifice, une petite pièce servait à l'origine de cimetière _ad sanctos_ #footnote[Solenne Szys, op. cit., p. 3.] _(il me semble propable qu'il s'agisse du tombeau construit en 1773)_. La terre et le sable nécessaires aux inhumations y auraient été montés à dos d'homme dans des récipients confectionnés à partir de fonds d'épicéa #footnote[Solenne Szys, op. cit., p. 3.]. Le cimetière communal actuel, situé plus haut et dominant le hameau, semble quant à lui avoir été aménagé entre 1808 et 1874.
 
 #figure(
   caption: [Le cimetière actuel (2020-08-03)],
@@ -551,7 +558,7 @@ Au-delà de l'office religieux, la messe dominicale était l'occasion pour les h
       pretre([Fantino], [Louis], birth: [1876 à S#super[t]-Martin-Vésubie]),
     )
   },
-)
+)<liste_pretres_st_col>
 
 #pagebreak()
 
