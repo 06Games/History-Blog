@@ -330,7 +330,7 @@ Une seconde chapelle a ensuite été bâtie à l'emplacement de l'église actuel
 
 Un tombeau fut construit à l'interieur de cette dernière autour de la fin 1773, la première inhumation s'y tient le 16 janvier 1774 et fut dirigée par le prêtre usuel de Lantosque #footnote[#link("https://www.geneanet.org/registres/view/17492/190")[Registre des Sépultures de Lantosque (1679-1781): #text(lang: "la")["_Marie Thaon Besso vidua Petri Ciais ætate annorum circiter 60 sacramento pænitentiæ et Eucharistiæ, non extremæ unctionis munita obiit die 15 januarii 1774, et die sequenti sepulta fuit in tumulo recenter constructo in Saccello S. Colombani, huc tamen delatis parrocho presentaneo integre solitis funeralibus._"]]].
 
-Un chapelain permanent est attitré à partir de 1784 (voir @liste_pretres_st_col).
+Un chapelain dedié y est attesté dès 1777 (voir @liste_pretres_st_col).
 
 La chapelle devint église paroissiale à la Révolution.
 
@@ -485,7 +485,7 @@ Au-delà de l'office religieux, la messe dominicale était l'occasion pour les h
       pretre(
         [Ramin],
         [Louis],
-        notes: [Puis vicaire à partir de 1779 jusqu'en 1781 en remplacement de Thomas Passeron, et ne semble plus avoir de rattachement particulier],
+        notes: [Chapelain\ Il est ensuite détaché de la chapelle dès 1779 pour devenir vicaire de la parroisse en remplacement de Thomas Passeron et ce jusqu'en 1781],
       ),
 
       [1783 #footnote(link("https://www.geneanet.org/registres/view/17414/257")[Registre des Baptêmes de Lantosque (1679 - 1790), folio 267 recto : Louis Gaglio, le 16 octobre 1783])],
