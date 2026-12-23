@@ -540,7 +540,7 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
 == Les notaires
 
 #table(
-  columns: (2cm, 2cm, 1fr),
+  columns: (2.1cm, 2.1cm, 1fr),
   align: horizon,
   table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
   [1579],
@@ -548,7 +548,7 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
   people(
     [Auda],
     [Jean Antoine],
-    notes: [Un chiffre "2" est écrit sur la couverture, cela signifie t-il qu'il s'agit du 2#super[nd] protocole ?],
+    notes: [Un chiffre _"2"_ est écrit sur la couverture de 1579, est-ce un 2#super[nd] protocole ?],
   ),
 
   [1582 #footnote(link("https://archives06.fr/ark:/79346/765900.2436491/dao/0/75")[3E 113/1 f.74])],
@@ -576,18 +576,25 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
     notes: [Le protocole de 1610 est présenté comme étant le 3#super[ème]],
   ),
 
-  [1622 @1674_rostagno], [], people([Torrino], [Barthélémy]),
+  [1615 #footnote(link("https://archives06.fr/ark:/79346/765909.2436493/img:03E113_002%20128_img"))],
+  [1624],
+  people([Torrino], [Barthélémy], filiation: [fils de Tonon]),
+
   [1625 @1674_rostagno], [], people([Millo], [Honoré]),
   [1626], [], people([Thaon], [André]),
-  [1641 #footnote(link("https://archives06.fr/ark:/79346/674248.2453940/img:03E019_070%20016_img"))<1674_rostagno>],
-  [1662 @1674_rostagno],
+
+  [1627 #footnote(link("https://archives06.fr/ark:/79346/674248.2453940/img:03E019_070%20031_img"))],
+  [1662 #footnote(link("https://archives06.fr/ark:/79346/674248.2453940/img:03E019_070%20016_img"))<1674_rostagno>],
   people([Maurino], [Dominique]),
 
   [1649 @1674_rostagno], [], people([Corniglione], [Pierre Paul]),
-
   [1673], [1703], people([Malaussena], [Pierre]),
   [1680], [1697], people([Fighiera], [André]),
-  [], [\<1712], people([Doya], [Jean Baptiste], notes: [Mentionné au décès de sa veuve le 1712-10-25]),
+
+  [1674 #footnote(link("https://archives06.fr/ark:/79346/674248.2453940/img:03E019_070%20017_img"))],
+  [],
+  people([Doya], [Jean Baptiste], death: [Avant 1712-10-25]),
+
   [], [1711], people([Daloni], [Jules César], death: [1711-12-18 à 60 ans]),
   [], [1715], people([Doya], [Claude Philippe], death: [1715-08-09 à 65 ans]),
 
@@ -604,17 +611,15 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
   [1738], [1783], people([Buffonio], [Joseph]),
   [1756], [1758], people([Galli], [Pierre Antoine], filiation: [fils de Barthélémy], death: [1758-06-04 à 38 ans]),
   [1760], [1772], people([Daloni], [Pierre Thomas]),
-  [1767], [1776], people([Fighiera], [Pierre Philippe]),
+  [1767], [1776], people([Fighiera], [Pierre Philippe], filiation: [fils de Pierre], death: [1778-05-25 à 35 ans]),
   [1777], [1800], people([Passeroni], [Barthélémy]),
   [1785], [1794], people([Boetto], [Alexandre]),
 )
 
-#pagebreak()
-
 == Les insinuateurs
 
 #table(
-  columns: (2cm, 2cm, 1fr),
+  columns: (2.1cm, 2.1cm, 1fr),
   align: horizon,
   table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
 
@@ -627,6 +632,7 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
       Époux de Françoise Thaon, fille du capitaine Philippe Thaon\
       Père du C#super[te] Jules Torrini de Monastero surnommé "Le Grand Torrini", médecin personnel de la duchesse Christine de France],
     death: [\~1649-09-22 (testament)],
+    filiation: [Même personne que le notaire fils de Tonon ?],
   ),
 
   [1617], [1628], people([Torrini], [Louis], filiation: [fils de Jacques]),
@@ -641,7 +647,7 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
 == Les chirurgiens
 
 #table(
-  columns: (2cm, 2cm, 1fr),
+  columns: (2.1cm, 2.1cm, 1fr),
   align: horizon,
   table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
   [1699], [], people([Steve], [Joseph]),
@@ -655,7 +661,7 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
 == Les avocats
 
 #table(
-  columns: (2cm, 2cm, 1fr),
+  columns: (2.1cm, 2.1cm, 1fr),
   align: horizon,
   table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
   [1712], [1726], people([Auda], [Jean Thomas]),
@@ -675,7 +681,7 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
 == Les capitaines
 
 #table(
-  columns: (2cm, 2cm, 1fr),
+  columns: (2.1cm, 2.1cm, 1fr),
   align: horizon,
   table.header([*1#super[ère] Ment°*], [*D#super[ère] Ment°*], [*Renseignements*]),
   [],
@@ -685,7 +691,7 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
     [Philippe],
     notes: [
       Capitaine des milices de Lantosque et Belvédère \
-      Anobli par lettres patentes du duc Charles Emmanuel I#super[er] de Savoie le 16 janvier 1617 \
+      Anobli par lettres patentes du duc Charles Emmanuel I#super[er] de Savoie le 1617-01-16 \
       Père du S#super[gr] Pierre Thaon de Saint-André, dont descend la lignée des Thaon de Revel
     ],
     birth: [\~1530],
