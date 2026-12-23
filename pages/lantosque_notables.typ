@@ -576,7 +576,15 @@ Inscrits, 840 (dont 54 à Saint-Colomban) #sym.dash.em Votants, 698 #sym.dash.em
     notes: [Le protocole de 1610 est présenté comme étant le 3#super[ème]],
   ),
 
+  [1622 @1674_rostagno], [], people([Torrino], [Barthélémy]),
+  [1625 @1674_rostagno], [], people([Millo], [Honoré]),
   [1626], [], people([Thaon], [André]),
+  [1641 #footnote(link("https://archives06.fr/ark:/79346/674248.2453940/img:03E019_070%20016_img"))<1674_rostagno>],
+  [1662 @1674_rostagno],
+  people([Maurino], [Dominique]),
+
+  [1649 @1674_rostagno], [], people([Corniglione], [Pierre Paul]),
+
   [1673], [1703], people([Malaussena], [Pierre]),
   [1680], [1697], people([Fighiera], [André]),
   [], [\<1712], people([Doya], [Jean Baptiste], notes: [Mentionné au décès de sa veuve le 1712-10-25]),
